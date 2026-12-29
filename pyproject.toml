@@ -7,7 +7,7 @@ dependencies = []
 license = { text = "MIT" }
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "holidays>=0.50", "korean-lunar-calendar>=0.3"]
+dev = ["pytest>=8", "pytest-cov", "holidays>=0.50", "korean-lunar-calendar>=0.3"]
 
 [project.scripts]
 krsmallbiz = "krsmallbiz.cli:main"

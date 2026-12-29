@@ -1,5 +1,8 @@
 # kr-smallbiz-utils (`krsmallbiz`)
 
+[![test](https://github.com/fieldonelab/kr-smallbiz-utils/actions/workflows/test.yml/badge.svg)](https://github.com/fieldonelab/kr-smallbiz-utils/actions/workflows/test.yml)
+[![license: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+
 한국 소규모 사업자용 **작은 Python 유틸·예제**입니다(표준 라이브러리만).
 
 | 기능 | 함수 | 한 줄 |
@@ -10,6 +13,16 @@
 | 원 단위 한글 표기 | `won_to_korean` `format_won` | `3850000` → `삼백팔십오만 원`, 계약서식 `금 …원정` |
 
 > 소개용 **견본**이며 법률·세무 자문이 아닙니다. **세율·세목별 기한 같은 세법 수치는 넣지 않았습니다** — 기한 날짜와 금액은 사용자가 넣습니다.
+
+![예제 실행 결과: 신고 기한 이월·금액 한글 표기·사업자등록번호 검증](docs/smallbiz-example.png)
+
+**3줄로 재현**
+
+```sh
+pip install -e ".[dev]"
+pytest -q --cov=krsmallbiz   # 시험 + 커버리지
+python examples/monthly_checklist.py
+```
 
 ```python
 from datetime import date
