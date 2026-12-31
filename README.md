@@ -1,3 +1,5 @@
+[English](README.en.md) | [한국어](README.md)
+
 # kr-smallbiz-utils (`krsmallbiz`)
 
 [![test](https://github.com/fieldonelab/kr-smallbiz-utils/actions/workflows/test.yml/badge.svg)](https://github.com/fieldonelab/kr-smallbiz-utils/actions/workflows/test.yml)
@@ -69,3 +71,5 @@ python examples/monthly_checklist.py
 ## 라이선스
 
 [MIT](LICENSE)(적용 범위 안내: [NOTICE](NOTICE)). 문의: contact@fieldonelab.com · https://fieldonelab.com
+
+한국어 README를 고치면 README.en.md도 함께 고칩니다.
