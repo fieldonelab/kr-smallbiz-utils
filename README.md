@@ -2,6 +2,8 @@
 
 # kr-smallbiz-utils (`krsmallbiz`)
 
+[저장소 구조도](docs/구조도.md)
+
 [![test](https://github.com/fieldonelab/kr-smallbiz-utils/actions/workflows/test.yml/badge.svg)](https://github.com/fieldonelab/kr-smallbiz-utils/actions/workflows/test.yml)
 [![license: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 
